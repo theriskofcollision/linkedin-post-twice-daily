@@ -1,4 +1,4 @@
-# Weekly Brief — 2026-11-08
+# Weekly Brief — 2026-11-15
 
 ## 📊 Performance (from your manual stats)
 | Vibe | Posts tracked | Mean impressions |
